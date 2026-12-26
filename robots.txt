@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/smooth-windows-11-shell-checker/sitemap.xml
